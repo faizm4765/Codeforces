@@ -5,13 +5,13 @@ using namespace std;
 // lets write code in the below method
 int go(string &s){
     int zero_cnt = 0, one_cnt = 0;
-        for(int i = 0; i < s.size(); i++){
-            if(s[i] == '0'){
-                zero_cnt++;
-            }else{
-                one_cnt++;
-            }
+    for(int i = 0; i < s.size(); i++){
+        if(s[i] == '0'){
+            zero_cnt++;
+        }else{
+            one_cnt++;
         }
+    }
         
     if(zero_cnt == one_cnt)
         return 0;
